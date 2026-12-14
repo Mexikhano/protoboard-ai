@@ -1,5 +1,5 @@
 const PREFIX='protoboard:'+self.registration.scope+':';
-const CACHE=PREFIX+'v0923';
+const CACHE=PREFIX+'v0961';
 const FILES=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const INDEX=new URL('./index.html',self.registration.scope).href;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
